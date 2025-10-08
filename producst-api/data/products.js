@@ -1,383 +1,704 @@
 const products = 
    [{
-  "id": "01K6ER1292QNEKFJ9DB8A62SM3",
-  "name": "Travel Laundry Bag",
-  "price": 9.99,
-  "category": "Travel",
-  "stock": 98
+  "id": 415,
+  "name": "John Doe",
+  "price": "$5.68",
+  "categori": "Toys",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/191x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12APSKBX0VKB18NXBVJV",
-  "name": "Pet Hair Vacuum Attachment",
-  "price": 14.99,
-  "category": "Pets",
-  "stock": 24
+  "id": 396,
+  "name": "David Lee",
+  "price": "$5.86",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/248x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12AQKPY27BVN9AB15BHM",
-  "name": "Emergency Preparedness Kit",
-  "price": 99.99,
-  "category": "Safety",
-  "stock": 86
+  "id": 557,
+  "name": "David Lee",
+  "price": "$7.46",
+  "categori": "Food - Grains",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/201x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12ARBYM92GYQPBEBCKDY",
-  "name": "Personal Blender with Cups",
-  "price": 34.99,
-  "category": "Kitchen",
-  "stock": 28
+  "id": 990,
+  "name": "Emily Brown",
+  "price": "$7.08",
+  "categori": "Food - Grains",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/246x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12AR0587X6K35KEHZHA8",
-  "name": "Sliced Ham",
-  "price": 5.49,
-  "category": "Food - Meat",
-  "stock": 10
+  "id": 242,
+  "name": "David Lee",
+  "price": "$9.72",
+  "categori": "Outdoor",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/145x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12AS8F4YXBXQP2CEXXBR",
-  "name": "Electric Food Slicer",
-  "price": 99.99,
-  "category": "Kitchen",
-  "stock": 42
+  "id": 448,
+  "name": "Emily Brown",
+  "price": "$2.40",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/102x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12ASQ0ZP82XYT8WYRPTD",
-  "name": "Tomato Basil Soup",
-  "price": 3.49,
-  "category": "Food - Canned Goods",
-  "stock": 51
+  "id": 651,
+  "name": "John Doe",
+  "price": "$6.31",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/221x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12AT28F3F63BED56N1CM",
-  "name": "Automatic Pet Feeder",
-  "price": 69.99,
-  "category": "Pets",
-  "stock": 26
+  "id": 849,
+  "name": "David Lee",
+  "price": "$5.70",
+  "categori": "Gaming",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/231x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12AT3AXNEJVV0AXCZZC6",
-  "name": "Cinnamon Sugar Tortilla Chips",
-  "price": 3.29,
-  "category": "Food - Snacks",
-  "stock": 77
+  "id": 411,
+  "name": "Emily Brown",
+  "price": "$9.47",
+  "categori": "Food - Vegetables",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/226x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12AVM76XNAVA4SP3FHVF",
-  "name": "Handheld Garment Steamer",
-  "price": 34.99,
-  "category": "Home",
-  "stock": 50
+  "id": 996,
+  "name": "Jane Smith",
+  "price": "$6.00",
+  "categori": "Food - Dressing",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/176x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12AVC9PGWDZ3P4XM7KYJ",
-  "name": "Ceramic Planter Set",
-  "price": 39.99,
-  "category": "Home",
-  "stock": 72
+  "id": 181,
+  "name": "Michael Johnson",
+  "price": "$0.47",
+  "categori": "Food - Snacks",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/163x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12AW0NVFDCNZEVP6HK1A",
-  "name": "Chocolate Hazelnut Granola",
-  "price": 4.49,
-  "category": "Food - Cereal",
-  "stock": 70
+  "id": 151,
+  "name": "Jane Smith",
+  "price": "$3.75",
+  "categori": "Kitchen",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/194x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12AWJTQ0W59YTNB75AVK",
-  "name": "Dog Frisbee Toy",
-  "price": 10.99,
-  "category": "Pets",
-  "stock": 9
+  "id": 550,
+  "name": "John Doe",
+  "price": "$6.75",
+  "categori": "Food - Baking & Cooking",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/202x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12AX9X07RJ2RNYNS0J11",
-  "name": "Instant Pot",
-  "price": 89.99,
-  "category": "Kitchen",
-  "stock": 29
+  "id": 39,
+  "name": "David Lee",
+  "price": "$4.37",
+  "categori": "Food - Bakery",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/155x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12AYEBN1TNY75QW0ZK0H",
-  "name": "Whole Roasted Chicken",
-  "price": 9.99,
-  "category": "Food - Meats",
-  "stock": 33
+  "id": 14,
+  "name": "David Lee",
+  "price": "$8.21",
+  "categori": "Office",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/158x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12AYN6CGC0VNB5F66P4E",
-  "name": "Pineapple Coconut Rice Mix",
-  "price": 3.99,
-  "category": "Food - Grains",
-  "stock": 66
+  "id": 478,
+  "name": "Michael Johnson",
+  "price": "$2.70",
+  "categori": "Food - Fresh Produce",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/219x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12AZP8DBFQPVKVX2P7F5",
-  "name": "Party Mini Dress",
-  "price": 69.99,
-  "category": "Clothing - Dresses",
-  "stock": 63
+  "id": 934,
+  "name": "Emily Brown",
+  "price": "$4.82",
+  "categori": "Pets",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/157x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12AZBSHM4M44ZRYX0WTE",
-  "name": "High-Quality Yoga Block",
-  "price": 12.99,
-  "category": "Fitness",
-  "stock": 30
+  "id": 235,
+  "name": "David Lee",
+  "price": "$3.92",
+  "categori": "Electronics",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/219x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12B0DK43GSGJ6K7SMCVK",
-  "name": "Rainbow Veggie Chips",
-  "price": 3.29,
-  "category": "Food - Snacks",
-  "stock": 93
+  "id": 92,
+  "name": "Michael Johnson",
+  "price": "$8.60",
+  "categori": "Food - Frozen Foods",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/233x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12B0B8C7CH188MXCMVHG",
-  "name": "Safety Goggles",
-  "price": 14.99,
-  "category": "Safety",
-  "stock": 78
+  "id": 770,
+  "name": "David Lee",
+  "price": "$0.85",
+  "categori": "Kitchen",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/156x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12B1D9XREMQYZR7YJ1ZE",
-  "name": "Digital Wireless Camera",
-  "price": 199.99,
-  "category": "Home Security",
-  "stock": 80
+  "id": 409,
+  "name": "John Doe",
+  "price": "$9.03",
+  "categori": "Food - Condiments",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/222x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12B1CGQS5VXC2PWADRN2",
-  "name": "Classic Pesto Sauce",
-  "price": 4.29,
-  "category": "Food - Sauces",
-  "stock": 2
+  "id": 294,
+  "name": "Emily Brown",
+  "price": "$3.08",
+  "categori": "Pets",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/131x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12B218SSDQFNR5QWYASS",
-  "name": "Compact Hair Dryer",
-  "price": 29.99,
-  "category": "Beauty",
-  "stock": 80
+  "id": 701,
+  "name": "David Lee",
+  "price": "$8.62",
+  "categori": "Tools",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/126x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12B25A30PWJ0CNYATCD0",
-  "name": "Picnic Blanket",
-  "price": 29.99,
-  "category": "Outdoor",
-  "stock": 42
+  "id": 662,
+  "name": "Michael Johnson",
+  "price": "$4.85",
+  "categori": "Clothing - Footwear",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/202x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12B3PXMJ1JYT43QGN0JT",
-  "name": "Smart Wi-Fi Light Bulbs",
-  "price": 19.99,
-  "category": "Smart Home",
-  "stock": 83
+  "id": 389,
+  "name": "Jane Smith",
+  "price": "$8.40",
+  "categori": "Food - Salads",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/214x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12B3XKNAWGDZW78KP8RF",
-  "name": "Sriracha Chili Sauce",
-  "price": 2.79,
-  "category": "Food - Condiments",
-  "stock": 80
+  "id": 910,
+  "name": "Emily Brown",
+  "price": "$1.09",
+  "categori": "Fitness",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/162x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12B4M9S3H7DB36Z9T7TQ",
-  "name": "Classic Caesar Salad Kit",
-  "price": 4.99,
-  "category": "Food - Salads",
-  "stock": 88
+  "id": 331,
+  "name": "Michael Johnson",
+  "price": "$1.26",
+  "categori": "Clothing - Footwear",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/221x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12B436ERRDJV4J71G5A9",
-  "name": "Silicone Stretch Lids",
-  "price": 14.99,
-  "category": "Kitchen",
-  "stock": 9
+  "id": 633,
+  "name": "Emily Brown",
+  "price": "$6.84",
+  "categori": "Food - Produce",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/169x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12B5V51QYV052Z828X4P",
-  "name": "Air Purifier",
-  "price": 129.99,
-  "category": "Home",
-  "stock": 55
+  "id": 654,
+  "name": "Jane Smith",
+  "price": "$6.75",
+  "categori": "Kitchen",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/173x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12B5FVSQWCE68WPGDSR3",
-  "name": "Magnetic Screen Door",
-  "price": 24.99,
-  "category": "Outdoor",
-  "stock": 66
+  "id": 143,
+  "name": "Emily Brown",
+  "price": "$9.10",
+  "categori": "Food - Seafood",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/174x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12B6NZXVGZMA86KWM3P6",
-  "name": "Peanut Butter Chocolate Chip Bars",
-  "price": 4.59,
-  "category": "Food - Snacks",
-  "stock": 97
+  "id": 449,
+  "name": "Michael Johnson",
+  "price": "$0.82",
+  "categori": "Kitchen",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/209x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12B7GTZK9EEH9K9CFG6T",
-  "name": "Toasted Coconut Granola",
-  "price": 4.99,
-  "category": "Food - Breakfast",
-  "stock": 49
+  "id": 620,
+  "name": "Emily Brown",
+  "price": "$2.07",
+  "categori": "Food - Condiments",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/230x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12B7E9HNM5S10D8QEQZT",
-  "name": "Compact Refrigerator",
-  "price": 199.99,
-  "category": "Home Appliances",
-  "stock": 77
+  "id": 180,
+  "name": "John Doe",
+  "price": "$7.13",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/153x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12B8T1QTNQ4Y2FA67CAB",
-  "name": "Lockable Bicycle Chain",
-  "price": 19.99,
-  "category": "Outdoor",
-  "stock": 15
+  "id": 310,
+  "name": "Emily Brown",
+  "price": "$4.43",
+  "categori": "Food - Grains",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/223x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12B8EC95YRKDVVR2MQCB",
-  "name": "Dark Chocolate Tart",
-  "price": 6.29,
-  "category": "Food - Desserts",
-  "stock": 21
+  "id": 905,
+  "name": "Michael Johnson",
+  "price": "$4.34",
+  "categori": "Food - Frozen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/134x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12B9Q38ZQQ2XZWBW782H",
-  "name": "Sliced Strawberries",
-  "price": 4.99,
-  "category": "Food - Fruits",
-  "stock": 48
+  "id": 330,
+  "name": "David Lee",
+  "price": "$7.56",
+  "categori": "Clothing - Pants",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/148x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12B9CBJHRDV1TPAD8MZ1",
-  "name": "Balsamic Salad Dressing",
-  "price": 2.99,
-  "category": "Food - Deli",
-  "stock": 23
+  "id": 869,
+  "name": "David Lee",
+  "price": "$6.64",
+  "categori": "Food - Meat",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/155x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12BAWFP3P2JFPD0HFF4V",
-  "name": "Almond Butter Crunch Bar",
-  "price": 1.99,
-  "category": "Food - Snacks",
-  "stock": 47
+  "id": 712,
+  "name": "Michael Johnson",
+  "price": "$2.50",
+  "categori": "Food - Snacks",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/142x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12BAJMMVVFYSK2DZAP67",
-  "name": "Honey Butter Popcorn",
-  "price": 2.99,
-  "category": "Food - Snacks",
-  "stock": 24
+  "id": 787,
+  "name": "Michael Johnson",
+  "price": "$2.10",
+  "categori": "Food - Prepared Foods",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/100x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12BB0QKBXPBXYYHV2HY3",
-  "name": "Sun-Dried Tomato Pesto",
-  "price": 4.49,
-  "category": "Food - Condiments",
-  "stock": 84
+  "id": 752,
+  "name": "David Lee",
+  "price": "$1.85",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/193x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12BBWSC51MZ8Z1RW1A9G",
-  "name": "Canvas Tote Bag",
-  "price": 19.99,
-  "category": "Clothing - Accessories",
-  "stock": 78
+  "id": 176,
+  "name": "David Lee",
+  "price": "$9.56",
+  "categori": "Food - Condiments",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/204x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12BCZZHAXJRPXKHQJ026",
-  "name": "Over-the-Door Hooks",
-  "price": 12.99,
-  "category": "Home",
-  "stock": 93
+  "id": 357,
+  "name": "David Lee",
+  "price": "$7.36",
+  "categori": "Garden",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/245x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BC7QZPQ821MNRC9VGT",
-  "name": "Memory Card",
-  "price": 15.99,
-  "category": "Storage",
-  "stock": 90
+  "id": 778,
+  "name": "Emily Brown",
+  "price": "$3.84",
+  "categori": "Audio",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/117x100.png/cc0000/ffffff"
 }, {
-  "id": "01K6ER12BDN44H0C17ZEYD830F",
-  "name": "Kale Caesar Salad Kit",
-  "price": 5.99,
-  "category": "Food - Salads",
-  "stock": 39
+  "id": 538,
+  "name": "Emily Brown",
+  "price": "$7.51",
+  "categori": "Food - Frozen Foods",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/136x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BD2S4XK3FRRHBNKC6X",
-  "name": "Eco-Friendly Disposable Plates",
-  "price": 22.99,
-  "category": "Kitchen",
-  "stock": 44
+  "id": 176,
+  "name": "David Lee",
+  "price": "$4.23",
+  "categori": "Home",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/119x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BEW64NT3Q5TAHFCRSB",
-  "name": "Foot Spa Bath Massager",
-  "price": 59.99,
-  "category": "Health",
-  "stock": 23
+  "id": 183,
+  "name": "David Lee",
+  "price": "$9.10",
+  "categori": "Food - Baking",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/214x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BE9DB26DADPQ03E5FA",
-  "name": "Vegetable Samosas",
-  "price": 4.99,
-  "category": "Food - Frozen",
-  "stock": 76
+  "id": 766,
+  "name": "Michael Johnson",
+  "price": "$1.98",
+  "categori": "Outdoor",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/172x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12BF7GJ438B2GWR32HB5",
-  "name": "DIY Candle Kit",
-  "price": 34.99,
-  "category": "Crafts",
-  "stock": 37
+  "id": 989,
+  "name": "David Lee",
+  "price": "$1.81",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/191x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12BFKTKDF3BM6N8B7M73",
-  "name": "Maple Syrup",
-  "price": 6.99,
-  "category": "Food - Condiments",
-  "stock": 80
+  "id": 366,
+  "name": "John Doe",
+  "price": "$4.58",
+  "categori": "Food - Snacks",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/143x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BGPHG8W7RZXK7RBDE0",
-  "name": "Strawberry Rhubarb Jam",
-  "price": 4.29,
-  "category": "Food - Condiments",
-  "stock": 67
+  "id": 499,
+  "name": "Michael Johnson",
+  "price": "$5.27",
+  "categori": "Food - Soups",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/132x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12BHYRDYADG043NGB69Z",
-  "name": "Vegetable Curry",
-  "price": 5.99,
-  "category": "Food - Frozen Foods",
-  "stock": 64
+  "id": 907,
+  "name": "Emily Brown",
+  "price": "$3.01",
+  "categori": "Books",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/210x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BHHQ322BNRYC4R9MWZ",
-  "name": "Almond Butter Cups",
-  "price": 3.29,
-  "category": "Food - Snacks",
-  "stock": 51
+  "id": 597,
+  "name": "Jane Smith",
+  "price": "$3.18",
+  "categori": "Safety",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/118x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12BJ5CHG0X7PDNEP6BYE",
-  "name": "Buffalo Chicken Wraps",
-  "price": 5.99,
-  "category": "Food - Prepared Meals",
-  "stock": 14
+  "id": 443,
+  "name": "John Doe",
+  "price": "$5.16",
+  "categori": "Garden",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/212x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12BJP93KVRK7J1WWWV35",
-  "name": "Nordic Berry Smoothie",
-  "price": 3.99,
-  "category": "Food - Frozen Foods",
-  "stock": 43
+  "id": 94,
+  "name": "Emily Brown",
+  "price": "$0.94",
+  "categori": "Food - Spices",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/125x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BKKJ6KBJM22Y0V1FT0",
-  "name": "Wall-Mounted Spice Rack",
-  "price": 39.99,
-  "category": "Kitchen",
-  "stock": 78
+  "id": 192,
+  "name": "Emily Brown",
+  "price": "$9.58",
+  "categori": "Food - Frozen Vegetables",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/188x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12BKBDEDBM0NT1FWVQR3",
-  "name": "Cinnamon Rolls",
-  "price": 4.49,
-  "category": "Food - Bakery",
-  "stock": 58
+  "id": 155,
+  "name": "Michael Johnson",
+  "price": "$3.00",
+  "categori": "Clothing - Coats",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/140x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BMBF04RFK92HNDFP8M",
-  "name": "Sweet Chili Thai Sauce",
-  "price": 3.49,
-  "category": "Food - Condiments",
-  "stock": 84
+  "id": 400,
+  "name": "John Doe",
+  "price": "$5.96",
+  "categori": "Food - Frozen Foods",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/211x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BM5HKADWT7NWSE9PS9",
-  "name": "Quinoa and Kale Salad Kit",
-  "price": 5.29,
-  "category": "Food - Salads",
-  "stock": 96
+  "id": 7,
+  "name": "David Lee",
+  "price": "$7.63",
+  "categori": "Kitchen",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/230x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12BNEHTJ4BDJZTXEEEKB",
-  "name": "Vegetable Pizza Rolls",
-  "price": 6.49,
-  "category": "Food - Frozen Foods",
-  "stock": 70
+  "id": 853,
+  "name": "John Doe",
+  "price": "$9.62",
+  "categori": "Food - Frozen Foods",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/118x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12BNF9E0BR0WTFJPNKEV",
-  "name": "Electric Rice Cooker",
-  "price": 39.99,
-  "category": "Kitchen",
-  "stock": 26
+  "id": 540,
+  "name": "Emily Brown",
+  "price": "$6.22",
+  "categori": "Photography",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/196x100.png/5fa2dd/ffffff"
 }, {
-  "id": "01K6ER12BP9XXHR2YEFZSCRPQA",
-  "name": "Pumpkin Spice Pancake Mix",
-  "price": 3.49,
-  "category": "Food - Breakfast",
-  "stock": 95
+  "id": 160,
+  "name": "David Lee",
+  "price": "$2.56",
+  "categori": "Toys",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/224x100.png/dddddd/000000"
 }, {
-  "id": "01K6ER12BP2F8P68V6J946GNEJ",
-  "name": "Beef Sirloin Steak",
-  "price": 15.99,
-  "category": "Food - Meat",
-  "stock": 17
+  "id": 389,
+  "name": "Jane Smith",
+  "price": "$3.60",
+  "categori": "Computers",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/194x100.png/ff4444/ffffff"
 }, {
-  "id": "01K6ER12BQV8Z89GZRK6119BDC",
-  "name": "Sweet Potato and Chickpea Bowl",
-  "price": 6.49,
-  "category": "Food - Frozen Food",
-  "stock": 45
-}];
+  "id": 614,
+  "name": "Jane Smith",
+  "price": "$3.74",
+  "categori": "Food - Condiments",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/189x100.png/cc0000/ffffff"
+}, {
+  "id": 164,
+  "name": "Emily Brown",
+  "price": "$8.17",
+  "categori": "Home",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/237x100.png/cc0000/ffffff"
+}, {
+  "id": 941,
+  "name": "Michael Johnson",
+  "price": "$2.70",
+  "categori": "Food - Seafood",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/208x100.png/ff4444/ffffff"
+}, {
+  "id": 33,
+  "name": "Jane Smith",
+  "price": "$0.43",
+  "categori": "Food - Confectionery",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/231x100.png/dddddd/000000"
+}, {
+  "id": 495,
+  "name": "Jane Smith",
+  "price": "$0.17",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/195x100.png/ff4444/ffffff"
+}, {
+  "id": 307,
+  "name": "Emily Brown",
+  "price": "$9.08",
+  "categori": "Safety",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/111x100.png/ff4444/ffffff"
+}, {
+  "id": 671,
+  "name": "David Lee",
+  "price": "$4.27",
+  "categori": "Food - Baking",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/210x100.png/cc0000/ffffff"
+}, {
+  "id": 818,
+  "name": "David Lee",
+  "price": "$9.33",
+  "categori": "Pets",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/110x100.png/5fa2dd/ffffff"
+}, {
+  "id": 448,
+  "name": "Emily Brown",
+  "price": "$3.79",
+  "categori": "Food - Frozen Meals",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/158x100.png/5fa2dd/ffffff"
+}, {
+  "id": 77,
+  "name": "Michael Johnson",
+  "price": "$5.73",
+  "categori": "Clothing - Loungewear",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/172x100.png/dddddd/000000"
+}, {
+  "id": 240,
+  "name": "David Lee",
+  "price": "$2.29",
+  "categori": "Kitchen",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/163x100.png/dddddd/000000"
+}, {
+  "id": 924,
+  "name": "Jane Smith",
+  "price": "$6.81",
+  "categori": "Food - Canned Goods",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/202x100.png/ff4444/ffffff"
+}, {
+  "id": 778,
+  "name": "Jane Smith",
+  "price": "$8.51",
+  "categori": "Fitness",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/189x100.png/ff4444/ffffff"
+}, {
+  "id": 295,
+  "name": "Emily Brown",
+  "price": "$2.91",
+  "categori": "Kitchen",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/156x100.png/5fa2dd/ffffff"
+}, {
+  "id": 357,
+  "name": "Jane Smith",
+  "price": "$5.31",
+  "categori": "Food - Bakery",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/116x100.png/cc0000/ffffff"
+}, {
+  "id": 450,
+  "name": "Emily Brown",
+  "price": "$9.08",
+  "categori": "Art Supplies",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/120x100.png/ff4444/ffffff"
+}, {
+  "id": 327,
+  "name": "David Lee",
+  "price": "$8.06",
+  "categori": "Food - Prepared Foods",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/184x100.png/dddddd/000000"
+}, {
+  "id": 670,
+  "name": "Emily Brown",
+  "price": "$9.73",
+  "categori": "Office",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/191x100.png/cc0000/ffffff"
+}, {
+  "id": 484,
+  "name": "David Lee",
+  "price": "$6.89",
+  "categori": "Fitness",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/106x100.png/cc0000/ffffff"
+}, {
+  "id": 515,
+  "name": "Michael Johnson",
+  "price": "$7.74",
+  "categori": "Food - Fresh Produce",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/133x100.png/5fa2dd/ffffff"
+}, {
+  "id": 341,
+  "name": "David Lee",
+  "price": "$9.00",
+  "categori": "Food - Jams & Jellies",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/129x100.png/ff4444/ffffff"
+}, {
+  "id": 682,
+  "name": "Michael Johnson",
+  "price": "$3.12",
+  "categori": "Food - Condiments",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/244x100.png/5fa2dd/ffffff"
+}, {
+  "id": 295,
+  "name": "Michael Johnson",
+  "price": "$6.29",
+  "categori": "Outdoor",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/200x100.png/ff4444/ffffff"
+}, {
+  "id": 469,
+  "name": "David Lee",
+  "price": "$4.21",
+  "categori": "Food - Beverages",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/243x100.png/cc0000/ffffff"
+}, {
+  "id": 978,
+  "name": "John Doe",
+  "price": "$7.87",
+  "categori": "Outdoor",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/135x100.png/dddddd/000000"
+}, {
+  "id": 514,
+  "name": "Emily Brown",
+  "price": "$1.16",
+  "categori": "Toys",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/134x100.png/dddddd/000000"
+}, {
+  "id": 393,
+  "name": "David Lee",
+  "price": "$1.25",
+  "categori": "Office",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/182x100.png/ff4444/ffffff"
+}, {
+  "id": 409,
+  "name": "David Lee",
+  "price": "$8.78",
+  "categori": "Food - Frozen Meals",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/224x100.png/5fa2dd/ffffff"
+}, {
+  "id": 209,
+  "name": "John Doe",
+  "price": "$7.16",
+  "categori": "Art Supplies",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/220x100.png/ff4444/ffffff"
+}, {
+  "id": 782,
+  "name": "Michael Johnson",
+  "price": "$7.12",
+  "categori": "Food - Condiments",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/201x100.png/dddddd/000000"
+}, {
+  "id": 438,
+  "name": "Michael Johnson",
+  "price": "$8.59",
+  "categori": "Pets",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/166x100.png/cc0000/ffffff"
+}, {
+  "id": 791,
+  "name": "David Lee",
+  "price": "$4.65",
+  "categori": "Food - Prepared Meals",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/196x100.png/5fa2dd/ffffff"
+}, {
+  "id": 91,
+  "name": "Jane Smith",
+  "price": "$5.88",
+  "categori": "Home",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/145x100.png/cc0000/ffffff"
+}, {
+  "id": 903,
+  "name": "John Doe",
+  "price": "$9.29",
+  "categori": "Art Supplies",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/212x100.png/dddddd/000000"
+}, {
+  "id": 231,
+  "name": "David Lee",
+  "price": "$5.86",
+  "categori": "Garden",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/134x100.png/cc0000/ffffff"
+}, {
+  "id": 702,
+  "name": "John Doe",
+  "price": "$7.16",
+  "categori": "Food - Snacks",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/117x100.png/cc0000/ffffff"
+}, {
+  "id": 505,
+  "name": "Emily Brown",
+  "price": "$0.59",
+  "categori": "Clothing - Bottoms",
+  "stock": "NASDAQ",
+  "image": "http://dummyimage.com/179x100.png/5fa2dd/ffffff"
+}, {
+  "id": 366,
+  "name": "David Lee",
+  "price": "$0.55",
+  "categori": "Automotive",
+  "stock": "NYSE",
+  "image": "http://dummyimage.com/185x100.png/5fa2dd/ffffff"
+}]
 
-
-module.exports =  products
+module.exports = products;
